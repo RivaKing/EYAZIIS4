@@ -1,0 +1,39 @@
+body { background-color: #f8f9fa; font-family: 'Segoe UI', sans-serif; }
+.tree-box {
+    height: 550px;
+    border: 1px solid #dee2e6;
+    background: #fff;
+    overflow: hidden; /* Важно для зума */
+    border-radius: 0 0 8px 8px;
+    cursor: grab;
+}
+.tree-box:active { cursor: grabbing; }
+.node circle { fill: #0d6efd; stroke: #fff; stroke-width: 2px; cursor: pointer; }
+.node text { font-size: 11px; pointer-events: none; fill: #333; }
+.link { fill: none; stroke: #ccc; stroke-width: 1.5px; }
+.node:hover circle { fill: #ff5722; }
+.tooltip {
+    position: absolute; text-align: center; padding: 5px;
+    font: 12px sans-serif; background: #333; color: #fff;
+    border-radius: 4px; pointer-events: none; display: none;
+}
+#perfInfo { font-family: monospace; white-space: pre-wrap; }
+
+.tooltip-hint {
+  animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-xl {
+  max-width: 90%;
+}
+
+.table-sm th {
+  background-color: #f8f9fa;
+  position: sticky;
+  top: 0;
+}
